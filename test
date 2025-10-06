@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HKPrince909 — Chastity + Submission</title>
+  <link rel="icon" href="https://emojiapi.dev/api/v1/1f451.svg" type="image/svg+xml">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #6a0dad 0%, #1a001a 70%);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      text-shadow: 0 0 15px rgba(168, 85, 247, 0.8);
+    }
+
+    h2 {
+      font-weight: 300;
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #e0b3ff;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    a {
+      display: block;
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      text-decoration: none;
+      padding: 0.8rem 1rem;
+      border-radius: 999px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(5px);
+    }
+
+    a:hover {
+      background: rgba(168, 85, 247, 0.3);
+      transform: scale(1.03);
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+    }
+
+    .about {
+      max-width: 600px;
+      margin-top: 3rem;
+      font-weight: 300;
+      line-height: 1.6;
+      color: #e6ccff;
+    }
+
+    footer {
+      margin-top: 4rem;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>HKPrince909</h1>
+  <h2>Chastity + Submission</h2>
+
+  <div class="links">
+    <a href="https://x.com/hkprince909" target="_blank">Twitter / X</a>
+    <a href="https://justfor.fans/hkprince909" target="_blank">Just For Fans</a>
+    <a href="https://www.literotica.com/authors/HKPrince909/works/stories" target="_blank">Literotica</a>
+    <a href="https://cash.app/$hkprince909" target="_blank">CashApp</a>
+  </div>
+
+  <div class="about">
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi in consequat neque. 
+      Curabitur ac eros vel justo dignissim pharetra. Aliquam erat volutpat. Cras tempor 
+      justo at sapien vulputate, non iaculis nunc euismod.
+    </p>
+  </div>
+
+  <footer>
+    © 2025 HKPrince909
+  </footer>
+</body>
+</html>
